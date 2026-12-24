@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model StudySet {
+  id          String      @id @default(cuid())
+  slug        String      @unique
+  title       String
+  description String
+  sourceLang  String      @default("en")
+  targetLang  String      @default("es")
+  items       StudyItem[]
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+}
+
+model StudyItem {
+  id                   Int      @id
+  english              String
+  spanish              String
+  exampleSentenceEnglish String?
+  exampleSentenceSpanish String?
+  studySetId           String
+  studySet             StudySet @relation(fields: [studySetId], references: [id], onDelete: Cascade)
+
+  @@unique([studySetId, id])
+  @@index([studySetId])
+}
