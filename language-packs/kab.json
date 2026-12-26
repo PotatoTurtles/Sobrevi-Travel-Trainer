@@ -1,0 +1,522 @@
+{
+  "code": "kab",
+  "name": "Kabyle (Tamazight)",
+  "sourceLanguage": "en",
+  "slug": "travel-kab",
+  "title": "Kabyle (Tamazight) for travel",
+  "description": "Travel vocabulary draft. Proposed forms require native-speaker review.",
+  "status": "unverified",
+  "translationNote": "Unverified Algerian Kabyle draft. Native review is needed for vocabulary, inflections and local usage, including the descriptive vegetarian expression.",
+  "sources": [
+    "https://lexnary.com/dictionary/kabyle",
+    "https://www.anelmad.com/en/water",
+    "https://tatoeba.org/en/sentences/show/7081689",
+    "https://tatoeba.org/en/sentences/show/7082057",
+    "https://tatoeba.org/en/sentences/show/7357239",
+    "https://tatoeba.org/en/sentences/show/7082058",
+    "https://tatoeba.org/en/sentences/show/7082277",
+    "https://www.manythings.org/bilingual/kab/1677.html"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Ma ulac aɣilif"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Tanemmirt"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Azul"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Tuffɣa"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Axxam n usired"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Yiwen"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Sin"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Kraḍ"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Ih"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Ala"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Suref-iyi"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Smeḥ-iyi"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Ar timlilit"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Ṣbeḥ lxiṛ"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Tameddit yelhan"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Mselxiṛ"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Tallalt"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Anda?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Acu?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Melmi?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Acḥal?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Dagi"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Dinna"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Wagi"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Wihin"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Nekk"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Kečč"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Nekkni"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Aman"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Učči"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Amuɣ"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Amiḍan n lexlaṣ"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Restoran"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Lhutil"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Taxxamt"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Tasaruɣt"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Tiḥeṛṛit"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taxi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Abus"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Atren"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Taseṭṭa"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Asiḍi n yiɣallen"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tabrat n usiweḍ"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Abrid"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Takarḍa"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Azelmaḍ"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Ayeffus"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Seɣẓan ɣer zdat"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Aqrib"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Agug"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Yeldi"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Yemdel"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Ass-a"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Azekka"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Tura"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Sya ɣer zdat"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Bɣiɣ"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Ḥwaǧeɣ"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Ɣur-i"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Ur ɣur-i ara"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Fhmeɣ"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Ur fhimeɣ ara"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Ttmeslayeɣ"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Ur ttemsalayeɣ ara"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Nadiɣ"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Tteddueɣ ɣer"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Zmreɣ"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Ur zmireɣ ara"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Ssneɣ"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Ur ssineɣ ara"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Tzemreḍ ad iyi-tɛiwneḍ?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Tettmeslayeḍ s teglizit?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Rriɣ abrid"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Uḍneɣ"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Aṭbib"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Tfarma sya"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Bulisi"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Tagnit n leɛǧel"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Idrimen"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Takarḍa n ukkredi"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Idrimen s ufus"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Ssuma"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Arxiss"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Ɣlayen"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Yiwen nnig"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Yekfa"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Imensi n ṣṣbeḥ"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Imekli"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Imensi"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Lqahwa"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Lḥeččay"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Aɣi"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Aɣrum"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Afḍuǧ"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Aslem"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Win ur yetetten ara aksum"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Iḥma"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Ismiḍ"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Iččur d lben"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Aman, ttxil-k"
+    }
+  ]
+}

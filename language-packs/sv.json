@@ -1,0 +1,510 @@
+{
+  "code": "sv",
+  "name": "Swedish",
+  "sourceLanguage": "en",
+  "slug": "travel-sv",
+  "title": "Swedish for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Snälla"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Tack"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Hej"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Utgång"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Toalett"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Ett"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Två"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Tre"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Ja"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Nej"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Ursäkta mig"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Förlåt"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Hej då"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "God morgon"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "God eftermiddag"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "God kväll"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Hjälp"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Var?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Vad?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "När?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Hur mycket?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Här"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Där"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Det här"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Det där"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Jag"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Ni"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Vi"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Vatten"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Mat"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Meny"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Notan"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Restaurang"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Hotell"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Rum"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Nyckel"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Bokning"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taxi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Buss"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Tåg"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Station"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Flygplats"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Biljett"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Gata"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Karta"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Vänster"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Höger"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Rakt fram"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Nära"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Långt bort"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Öppet"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Stängt"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "I dag"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "I morgon"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Nu"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Senare"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Jag vill"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Jag behöver"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Jag har"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Jag har inte"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Jag förstår"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Jag förstår inte"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Jag talar"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Jag talar inte"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Jag letar efter"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Jag ska till"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Jag kan"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Jag kan inte"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Jag vet"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Jag vet inte"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Kan du hjälpa mig?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Talar du engelska?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Jag har gått vilse"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Jag är sjuk"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Läkare"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Apotek"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Polis"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Nödsituation"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Pengar"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Kreditkort"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Kontanter"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Pris"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Billig"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Dyr"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "En till"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Tillräckligt"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Frukost"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Lunch"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Middag"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kaffe"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Te"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Mjölk"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Bröd"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Kyckling"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Fisk"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Vegetarisk"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Varm"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Kall"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "God"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Vatten, tack"
+    }
+  ]
+}

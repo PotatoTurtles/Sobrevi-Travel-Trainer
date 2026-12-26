@@ -1,0 +1,523 @@
+{
+  "code": "sag",
+  "name": "Sango",
+  "sourceLanguage": "en",
+  "slug": "travel-sag",
+  "title": "Sango for travel",
+  "description": "100 useful words and phrases for getting around. Draft Sango uses some French loans. Many composed phrases and spellings require native review. All entries have draft forms. Meal names are descriptive and may vary locally. Native review is required.",
+  "status": "unverified",
+  "source": "https://www.omniglot.com/language/phrases/sango.htm ; some common nouns are unverified.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Mbi gbu gere ti mo"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Singîla"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Bara mo"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Ndô ti sigigi"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Kabineti"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Oko"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Use"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Ota"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "En"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Ên en"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Pardon"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Mawa"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Gue nzoni"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Ala lango ndjoni?"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Balaô"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Balaô"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Zängö!"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Na ndo wa?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Ye wa?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Na lâ wa?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Ye ni nginza yâ?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Awa"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Na ndo ni"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "So"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "So"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Mbi"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Mo"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "E"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Ngû"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Kobe"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Menu"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Faktire"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Restorã"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Otele"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Shambre"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Kle"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Rezervasiyo"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bisi"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Tren"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Gare"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Aeroporte"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tike"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Mbïla"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Karte"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Gâti"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Kôti"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Mbirimbiri"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Nduru"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Yongôro"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Lungula"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Kanga"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Lâsô"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Kêkerêke"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Fadesô"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Na peko"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Mbi ye"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Mbi yeke na bezoin ti"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Mbi yeke na"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Mbi yeke na ye ni ape"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Mbi ma awe"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Mbi ma ape"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Mbi tene"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Mbi tene ape"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Mbi yeke na kusala ti wara"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Mbi yeke gue na"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Mbi lingbi"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Mbi lingbi ape"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Mbi hinga"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Mbi hinga ape"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Mo lingbi singila na mbi?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Mo tene anglai?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Mbi gilisa lêgë awè"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Mbi yeke na kpälë"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Dokotoro"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Da ti minganga"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Polisi"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Urgence"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Ngïnza"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Karte ti nginza"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Nginza na maboko"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Koti"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Kete koti"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Koti mingi"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Oko wala"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "A lingbi awe"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Kobè ti ndapélélé"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Kobè ti békombitè"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Kobè ti lakui"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kafe"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Té"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Lê"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Mâpa"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Kôndo"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Susu"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Mbi te nyama ape"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Wâ"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Dë"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Kobe ni aye nzoni"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Ngû, pardon"
+    }
+  ],
+  "sources": [
+    "https://www.omniglot.com/language/phrases/sango.htm",
+    "https://www.unicode.org/cldr/cldr-aux/charts/23.1/summary/sg.html",
+    "https://mylittlewordland.com/course/391312/basic-sango-s%C3%A4ng%C3%B6",
+    "https://www.stars21.com/translator/english_to_sango.html",
+    "https://www.surandara-ub.org/wp-content/uploads/2024/09/RESSOURCES-NEOLOGIQUES-SANGO.pdf",
+    "https://33travels.com/useful-sango-phrases-central-african-republic/",
+    "https://maisonbangui.com/docs/apprendre-sango.pdf",
+    "https://sg.wiktionary.org/wiki/loin",
+    "https://polyglotclub.com/wiki/Language/Sango/Vocabulary/Food"
+  ]
+}

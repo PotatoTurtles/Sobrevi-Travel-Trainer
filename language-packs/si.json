@@ -1,0 +1,512 @@
+{
+  "code": "si",
+  "name": "Sinhala",
+  "sourceLanguage": "en",
+  "slug": "travel-si",
+  "title": "Sinhala for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "කරුණාකර"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "ස්තුතියි"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "ආයුබෝවන්"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "පිටවීම"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "වැසිකිළිය"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "එක"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "දෙක"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "තුන"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "ඔව්"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "නැහැ"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "සමාවෙන්න"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "මට සමාවෙන්න"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "ආයුබෝවන්"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "සුබ උදෑසනක්"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "සුබ සන්ධ්‍යාවක්"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "සුබ සන්ධ්‍යාවක්"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "උදව් කරන්න"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "කොහේද?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "මොකක්ද?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "කවදාද?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "කීයද?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "මෙතන"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "එතන"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "මෙය"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "එය"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "මම"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "ඔබ"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "අපි"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "වතුර"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "කෑම"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "කෑම ලැයිස්තුව"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "බිල"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "ආපන ශාලාව"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "හෝටලය"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "කාමරය"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "යතුර"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "වෙන් කිරීම"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "ටැක්සිය"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "බස් රථය"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "දුම්රිය"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "දුම්රිය ස්ථානය"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "ගුවන් තොටුපළ"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "ටිකට්පත"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "වීදිය"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "සිතියම"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "වම"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "දකුණ"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "කෙළින්ම"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "ළඟ"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "දුර"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "විවෘතයි"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "වසා ඇත"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "අද"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "හෙට"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "දැන්"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "පසුව"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "මට ඕනෑ"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "මට අවශ්‍යයි"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "මට තියෙනවා"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "මට නැහැ"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "මට තේරෙනවා"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "මට තේරෙන්නේ නැහැ"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "මම කතා කරනවා"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "මම කතා කරන්නේ නැහැ"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "මම සොයනවා"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "මම යනවා"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "මට පුළුවන්"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "මට බැහැ"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "මම දන්නවා"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "මම දන්නේ නැහැ"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "ඔබට මට උදව් කරන්න පුළුවන්ද?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "ඔබ ඉංග්‍රීසි කතා කරනවාද?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "මට පාර වැරදිලා"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "මට අසනීපයි"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "වෛද්‍යවරයා"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "ෆාමසිය"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "පොලිසිය"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "හදිසි අවස්ථාව"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "මුදල්"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "ක්‍රෙඩිට් කාඩ්පත"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "අතේ මුදල්"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "මිල"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "ලාභයි"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "මිල අධිකයි"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "තව එකක්"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "ඇති"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "උදෑසන ආහාරය"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "දවල් ආහාරය"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "රාත්‍රී ආහාරය"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "කෝපි"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "තේ"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "කිරි"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "පාන්"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "කුකුළු මස්"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "මාළු"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "නිර්මාංශ"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "උණු"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "සීතල"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "රසයි"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "වතුර, කරුණාකර"
+    }
+  ],
+  "status": "unverified",
+  "translationNote": "Direct draft translation. Fluent-speaker review recommended."
+}

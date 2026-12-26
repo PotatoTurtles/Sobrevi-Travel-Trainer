@@ -1,0 +1,515 @@
+{
+  "code": "mey",
+  "name": "Hassaniya Arabic",
+  "sourceLanguage": "en",
+  "slug": "travel-mey",
+  "title": "Hassaniya Arabic for travel",
+  "status": "unverified",
+  "description": "100 useful words and phrases for getting around. Approximate Hassaniya usage; spelling and regional forms vary. Native review recommended.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "من فضلك"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "شكرا"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "السلام عليكم"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "مخرج"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "بيت الخلا"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "واحد"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "اثنين"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "ثلاثة"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "إي"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "لا"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "اسمح لي"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "سامحني"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "ودعناك الملانا"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "صباح الخير"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "مساء الخير"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "مساء الخير"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "النجدة"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "وين؟"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "آتش؟"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "متين؟"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "باث هذا؟"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "هون"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "هناك"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "ذا"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "ذاك"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "أنا"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "أنت"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "نحن"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "الما"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "الطعام"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "القائمة"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "الحساب"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "مطعم"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "فندق"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "بيت"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "مفتاح"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "حجز"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "طاكسي"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "باص"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "تران"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "محطة"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "مطار"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "تذكرة"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "شارع"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "خريطة"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "يسار"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "يمين"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "على طول"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "قريب"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "بعيد"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "مفتوح"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "مسدود"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "اليوم"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "غدوه"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "تَوّ"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "من بعد"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "نبغى"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "نحتاج"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "عندي"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "ما عندي"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "نفهم"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "ماني فاهم"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "نتكلم"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "ما نتكلم"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "نلوج على"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "ماشي لِ"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "نقدر"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "ما نقدر"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "نعرف"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "ما نعرف"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "تقدر تعاونّي؟"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "تتكلم الإنجليزية؟"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "راني ضايع"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "راني مريض"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "طبيب"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "صيدلية"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "بوليس"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "حالة مستعجلة"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "فلوس"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "بطاقة بنكية"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "كاش"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "ثمن"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "رخيص"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "غالي"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "واحد آخر"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "كافي"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "فطور"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "غداء"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "عشاء"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "قهوة"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "أتاي"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "حليب"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "خبز"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "دجاج"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "حوت"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "نباتي"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "سخون"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "بارد"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "بنين"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "الما عافاك"
+    }
+  ],
+  "sources": [
+    "https://www.livelingua.com/peace-corps/Arabic-Mauritanian/Peace%20Corps%20Mauritanian%20Arabic.pdf"
+  ],
+  "source": "Direct Hassaniya Arabic draft; regional wording and spelling require native-speaker review."
+}

@@ -1,0 +1,516 @@
+{
+  "code": "mlq",
+  "name": "Maninkakan (Maninka)",
+  "sourceLanguage": "en",
+  "slug": "travel-mlq",
+  "title": "Maninkakan (Maninka) for travel",
+  "status": "unverified",
+  "description": "100 useful words and phrases for getting around. Approximate western Maninkakan vocabulary. Proposed forms require native-speaker review.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "N b'i deli"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "I ni ce"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "I ni ke"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Bɔda"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Ɲɛgɛn"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Kelen"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Fila"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Saba"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Awo"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Ayi"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "N hakɛ to"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "N hakɛ to"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Ka an bɛn"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "I ni sɔɔma"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "I ni tele"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "I ni wura"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Dɛmɛ"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Min?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Mun?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Tuma jumɛn?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Joli?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Yan"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Yen"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Nin"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "O"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "N"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "I"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "An"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Ji"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Dumuni"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Dumuni sɛbɛn"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Addition"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Dumunidaga"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Otɛli"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "So"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Kɔkili"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Réservation"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bisi"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Tereni"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Gara"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Aviyɔn sira"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tikɛti"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Sira"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Karte"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Numankɛnɛ"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Kininkɛnɛ"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Ɲɛfɛ sira"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Surun"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Jan"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Da yelɛn"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Da tugulen"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Bi"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Sini"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Sisan"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Kɔfɛ"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "N b'a fɛ"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "N mago bɛ"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "N fɛ"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "N fɛ tɛ"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "N b'a faamu"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "N t'a faamu"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "N bɛ kuma"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "N tɛ kuma"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "N bɛ ɲini"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "N bɛ taa"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "N bɛ se"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "N tɛ se"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "N b'a lɔn"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "N t'a lɔn"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "I bɛ se ka n dɛmɛ wa?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "I bɛ angilɛkan fɔ wa?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "N tununna"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "N bana"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Dɔgɔtɔrɔ"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Furakɛyɔrɔ"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Polisi"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Ko gɛlɛn"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Wari"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Kredi kariti"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Wari yɛrɛ"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Sɔngɔ"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Sɔngɔ duman"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Sɔngɔ gɛlɛn"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Kelen kɔni"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "A dafalen don"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Daraaka"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Tile dumuni"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Su dumuni"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kafe"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Te"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Nɔnɔ"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Buru"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Sɛsogo"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Jɛgɛ"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Mɔgɔ min tɛ sogo dun"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Kalan"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Nɛnɛ"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "A ka di"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Ji, n b'i deli"
+    }
+  ],
+  "sources": [
+    "https://www.ankataa.com/maninka-greetings-and-phrases",
+    "https://www.omniglot.com/language/numbers/maninka.htm"
+  ],
+  "source": "https://www.ankataa.com/maninka-greetings-and-phrases ; https://www.ankataa.com/blog/2023/10/15/resources-for-learning-western-maninka . Guinean Maninka and shared Manding forms are approximate for Western Maninkakan; review required."
+}

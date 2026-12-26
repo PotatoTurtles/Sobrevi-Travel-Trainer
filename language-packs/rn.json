@@ -1,0 +1,512 @@
+{
+  "code": "rn",
+  "name": "Kirundi",
+  "sourceLanguage": "en",
+  "slug": "travel-rn",
+  "title": "Kirundi for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Ndakwinginze"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Urakoze"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Amahoro"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Iryango ryo gusohoka"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Akazu ka surwumwe"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Rimwe"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Kabiri"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Gatatu"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Ego"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Oya"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Mbabarira"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Mbabarira"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Turagusavye"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Mwaramutse"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Mwiriwe"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Mwiriwe neza"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Tabara"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "He?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Iki?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Ryari?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Angahe?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Hano"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Hariya"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Iki"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Kiriya"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Jewe"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Wewe"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Twebwe"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Amazi"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Ivyokurya"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Urutonde rw'ivyokurya"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Konti"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Ihoteli y'ivyokurya"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Ihoteli"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Icumba"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Imfunguruzo"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Kubika ikibanza"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bisi"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Gari ya moshi"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Igaraje"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Ikibuga c'indege"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Itike"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Ibarabara"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Ikarata y'isi"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Ibumoso"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Iburyo"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Ugororoke"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Hafi"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Kure"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Biruguruye"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Birugaye"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Uyu musi"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Ejo"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Ubu"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Mu nyuma"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Ndashaka"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Nkeneye"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Ndafise"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Nta co mfise"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Ndatahura"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Sintahura"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Ndavuga"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Simbivuga"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Ndirondera"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Ndiko ndaja"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Ndashobora"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Sinshobora"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Ndazi"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Sinzi"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Woshobora kumfasha?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Uravuga icongereza?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Nazimiye"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Ndarwaye"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Muganga"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Farumasi"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Igipolisi"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Ikibazo cihutirwa"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Amahera"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Ikarata y'ingurane"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Amahera y'intoke"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Igiciro"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Bizimbutse"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Bizimvye"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Ikindi kimwe"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Birahagije"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Imfungurwa zo mu gitondo"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Imfungurwa zo ku murango"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Imfungurwa zo ku mugoroba"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Ikawa"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Itiyi"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Amata"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Umukate"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Inkoko"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Ifi"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Uwutarya inyama"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Birashushe"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Birakonje"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Biraryoshe"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Amazi, ndakwinginze"
+    }
+  ],
+  "status": "unverified",
+  "translationNote": "Draft translations; native-speaker review recommended before travel use."
+}

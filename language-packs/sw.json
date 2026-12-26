@@ -1,0 +1,510 @@
+{
+  "code": "sw",
+  "name": "Swahili",
+  "sourceLanguage": "en",
+  "slug": "travel-sw",
+  "title": "Swahili for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Tafadhali"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Asante"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Hujambo"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Toka"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Choo"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Moja"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Mbili"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Tatu"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Ndiyo"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Hapana"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Samahani"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Pole"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Kwaheri"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Habari za asubuhi"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Habari za mchana"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Habari za jioni"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Msaada"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Wapi?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Nini?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Lini?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Bei gani?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Hapa"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Pale"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Hiki"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Kile"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Mimi"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Wewe"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Sisi"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Maji"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Chakula"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Menyu"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Bili"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Mgahawa"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Hoteli"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Chumba"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Ufunguo"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Hifadhi"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Teksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Basi"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Treni"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Kituo"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Uwanja wa ndege"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tiketi"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Barabara"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Ramani"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Kushoto"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Kulia"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Moja kwa moja"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Karibu"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Mbali"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Wazi"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Imefungwa"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Leo"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Kesho"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Sasa"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Baadaye"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Nataka"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Nahitaji"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Nina"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Sina"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Ninaelewa"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Sielewi"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Ninazungumza"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Sizungumzi"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Natafuta"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Ninaenda"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Naweza"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Siwezi"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Najua"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Sijui"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Unaweza kunisaidia?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Unazungumza Kiingereza?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Nimepotea"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Mimi ni mgonjwa"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Daktari"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Duka la dawa"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Polisi"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Dharura"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Pesa"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Kadi ya mkopo"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Pesa taslimu"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Bei"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Nafuu"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Ghali"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Moja zaidi"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Inatosha"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Kifungua kinywa"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Chakula cha mchana"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Chakula cha jioni"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kahawa"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Chai"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Maziwa"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Mkate"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Kuku"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Samaki"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Mla mboga"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Moto"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Baridi"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Tamu"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Maji, tafadhali"
+    }
+  ]
+}

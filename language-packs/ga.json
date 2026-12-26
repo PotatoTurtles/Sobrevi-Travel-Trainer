@@ -1,0 +1,510 @@
+{
+  "code": "ga",
+  "name": "Irish",
+  "sourceLanguage": "en",
+  "slug": "travel-ga",
+  "title": "Irish for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Le do thoil"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Go raibh maith agat"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Dia duit"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Bealach amach"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Leithreas"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "A haon"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "A dó"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "A trí"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Sea"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Ní hea"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Gabh mo leithscéal"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Tá brón orm"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Slán"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Maidin mhaith"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Tráthnóna maith"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Oíche mhaith"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Cabhair"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Cá?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Cad?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Cathain?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Cé mhéad?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Anseo"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Ansiúd"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Seo"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Sin"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Mé"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Tú"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Muid"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Uisce"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Bia"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Biachlár"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "An bille"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Bialann"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Óstán"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Seomra"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Eochair"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Áirithint"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Tacsaí"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bus"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Traein"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Stáisiún"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Aerfort"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Ticéad"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Sráid"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Léarscáil"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Ar chlé"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Ar dheis"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Díreach ar aghaidh"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Gar"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "I bhfad"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Oscailte"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Dúnta"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Inniu"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Amárach"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Anois"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Níos déanaí"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Ba mhaith liom"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Teastaíonn uaim"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Tá agam"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Níl agam"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Tuigim"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Ní thuigim"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Labhraím"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Ní labhraím"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Táim ag lorg"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Táim ag dul go"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Is féidir liom"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Ní féidir liom"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Tá a fhios agam"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Níl a fhios agam"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "An féidir leat cabhrú liom?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "An labhraíonn tú Béarla?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Táim caillte"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Tá mé tinn"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Dochtúir"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Cógaslann"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Póilíní"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Éigeandáil"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Airgead"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Cárta creidmheasa"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Airgead tirim"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Praghas"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Saor"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Daor"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Ceann eile"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Go leor"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Bricfeasta"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Lón"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Dinnéar"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Caife"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Tae"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Bainne"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Arán"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Sicín"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Iasc"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Veigeatóir"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Te"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Fuar"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Blasta"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Uisce, le do thoil"
+    }
+  ]
+}

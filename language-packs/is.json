@@ -1,0 +1,510 @@
+{
+  "code": "is",
+  "name": "Icelandic",
+  "sourceLanguage": "en",
+  "slug": "travel-is",
+  "title": "Icelandic for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Vinsamlegast"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Takk"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Halló"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Útgönguleið"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Salerni"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Einn"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Tveir"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Þrír"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Já"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Nei"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Afsakið"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Fyrirgefðu"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Bless"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Góðan morgun"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Góðan dag"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Gott kvöld"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Hjálp"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Hvar?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Hvað?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Hvenær?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Hvað kostar það?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Hér"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Þar"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Þetta"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Það"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Ég"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Þú"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Við"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Vatn"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Matur"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Matseðill"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Reikningurinn"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Veitingastaður"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Hótel"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Herbergi"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Lykill"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Bókun"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Leigubíll"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Strætó"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Lest"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Stöð"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Flugvöllur"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Miði"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Gata"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Kort"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Vinstri"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Hægri"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Beint áfram"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Nálægt"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Langt í burtu"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Opið"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Lokað"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Í dag"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Á morgun"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Núna"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Seinna"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Ég vil"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Ég þarf"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Ég á"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Ég á ekki"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Ég skil"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Ég skil ekki"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Ég tala"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Ég tala ekki"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Ég leita að"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Ég er á leiðinni til"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Ég get"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Ég get ekki"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Ég veit"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Ég veit ekki"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Geturðu hjálpað mér?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Talarðu ensku?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Ég er týnd/ur"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Ég er veik/ur"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Læknir"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Apótek"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Lögregla"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Neyðartilvik"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Peningar"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Kreditkort"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Reiðufé"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Verð"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Ódýrt"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Dýrt"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Eitt í viðbót"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Nóg"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Morgunmatur"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Hádegismatur"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Kvöldmatur"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kaffi"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Te"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Mjólk"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Brauð"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Kjúklingur"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Fiskur"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Grænmetisréttur"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Heitt"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Kalt"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Ljúffengt"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Vatn, takk"
+    }
+  ]
+}

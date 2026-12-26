@@ -1,0 +1,513 @@
+{
+  "code": "mg",
+  "name": "Malagasy",
+  "sourceLanguage": "en",
+  "slug": "travel-mg",
+  "title": "Malagasy for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "variety": "Standard Malagasy",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Azafady"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Misaotra"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Manao ahoana"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Fivoahana"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Trano fivoahana"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Iray"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Roa"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Telo"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Eny"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Tsia"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Azafady"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Miala tsiny"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Veloma"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Manao ahoana maraina"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Manao ahoana atoandro"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Manao ahoana hariva"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Vonjeo"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Aiza?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Inona?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Rahoviana?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Ohatrinona?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Eto"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Ery"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Ity"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Iry"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Izaho"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Ianao"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Isika"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Rano"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Sakafo"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Lisitry ny sakafo"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Faktiora"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Toeram-pisakafoanana"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Hotely"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Efitrano"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Fanalahidy"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Famandrihana"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bis"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Lamasinina"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Gara"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Seranam-piaramanidina"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tapakila"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Lalana"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Sarintany"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Ankavia"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Ankavanana"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Mahitsy"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Akaiky"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Lavitra"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Misokatra"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Mihidy"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Androany"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Rahampitso"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Izao"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Any aoriana"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Te aho"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Mila aho"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Manana aho"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Tsy manana aho"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Azoko"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Tsy azoko"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Miteny aho"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Tsy miteny aho"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Mitady aho"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Handeha ho any aho"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Afaka aho"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Tsy afaka aho"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Fantatro"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Tsy fantatro"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Afaka manampy ahy ve ianao?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Miteny anglisy ve ianao?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Very aho"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Marary aho"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Dokotera"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Farmasia"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Polisy"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Hamehana"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Vola"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Karatra fitateram-bola"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Vola mivantana"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Vidiny"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Mora"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Lafo"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Iray fanampiny"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Ampy"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Sakafo maraina"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Sakafo atoandro"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Sakafo hariva"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kafe"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Dite"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Ronono"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Mofo"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Akoho"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Trondro"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Tsy mihinan-kena"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Mafana"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Mangatsiaka"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Matsiro"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Rano, azafady"
+    }
+  ],
+  "status": "unverified",
+  "translationNote": "Direct draft translation. Fluent-speaker review recommended."
+}

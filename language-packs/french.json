@@ -1,0 +1,510 @@
+{
+  "code": "fr",
+  "name": "French",
+  "sourceLanguage": "en",
+  "slug": "travel-french-basics",
+  "title": "French for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "S'il vous plaît"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Merci"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Bonjour"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Sortie"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Toilettes"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Un / Une"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Deux"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Trois"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Oui"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Non"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Excusez-moi"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Je suis désolé(e)"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Au revoir"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Bonjour"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Bon après-midi"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Bonsoir"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Aide"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Où ?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Quoi ?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Quand ?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Combien ?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Ici"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Là-bas"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Ceci"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Cela"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Je"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Vous"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Nous"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Eau"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Nourriture"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Menu"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Addition"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Restaurant"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Hôtel"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Chambre"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Clé"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Réservation"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taxi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bus"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Train"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Gare"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Aéroport"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Billet"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Rue"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Carte"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Gauche"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Droite"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Tout droit"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Près"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Loin"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Ouvert"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Fermé"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Aujourd'hui"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Demain"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Maintenant"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Plus tard"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Je veux"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "J'ai besoin de"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "J'ai"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Je n'ai pas"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Je comprends"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Je ne comprends pas"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Je parle"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Je ne parle pas"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Je cherche"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Je vais"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Je peux"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Je ne peux pas"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Je sais"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Je ne sais pas"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Pouvez-vous m'aider ?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Parlez-vous anglais ?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Je suis perdu(e)"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Je suis malade"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Médecin"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Pharmacie"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Police"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Urgence"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Argent"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Carte de crédit"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Espèces"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Prix"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Pas cher"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Cher"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Encore un(e)"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Assez"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Petit-déjeuner"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Déjeuner"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Dîner"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Café"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Thé"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Lait"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Pain"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Poulet"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Poisson"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Végétarien(ne)"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Chaud(e)"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Froid(e)"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Délicieux / Délicieuse"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "De l'eau, s'il vous plaît"
+    }
+  ]
+}

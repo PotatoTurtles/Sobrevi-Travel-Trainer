@@ -7,6 +7,65 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+enum WordStatus {
+  NOT_LEARNED
+  LEARNING
+  CONFIDENT
+}
+
+model User {
+  id          String             @id @default(cuid())
+  email       String             @unique
+  displayName String?
+  passwordHash String
+  authVersion Int                @default(0)
+  xpTotal     Int                @default(0)
+  lastStudySetSlug String?
+  wordProgress UserWordProgress[]
+  studySets   UserStudySet[]
+  xpEvents    XpEvent[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+}
+
+model Language {
+  code       String             @id
+  name       String
+  wordStatus UserWordProgress[]
+}
+
+model UserWordProgress {
+  id          String     @id @default(cuid())
+  userId      String
+  languageCode String
+  studyItemId Int
+  level       Int        @default(1)
+  introducedAt DateTime?
+  status      WordStatus @default(NOT_LEARNED)
+  updatedAt   DateTime   @updatedAt
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  language    Language   @relation(fields: [languageCode], references: [code], onDelete: Cascade)
+  studyItem   StudyItem  @relation(fields: [studyItemId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, languageCode, studyItemId])
+  @@index([userId, languageCode, level])
+  @@index([userId, languageCode, status])
+}
+
+model XpEvent {
+  id             String   @id @default(cuid())
+  userId         String
+  amount         Int
+  reason         String
+  idempotencyKey String?
+  metadata       Json?
+  createdAt      DateTime @default(now())
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, idempotencyKey])
+  @@index([userId, createdAt])
+}
+
 model StudySet {
   id          String      @id @default(cuid())
   slug        String      @unique
@@ -15,18 +74,32 @@ model StudySet {
   sourceLang  String      @default("en")
   targetLang  String      @default("es")
   items       StudyItem[]
+  users       UserStudySet[]
   createdAt   DateTime    @default(now())
   updatedAt   DateTime    @updatedAt
 }
 
+model UserStudySet {
+  id          String   @id @default(cuid())
+  userId      String
+  studySetId  String
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  studySet    StudySet @relation(fields: [studySetId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, studySetId])
+  @@index([userId, createdAt])
+}
+
 model StudyItem {
-  id                   Int      @id
-  english              String
-  spanish              String
+  id                    Int                 @id
+  english               String
+  targetText            String              @map("spanish")
   exampleSentenceEnglish String?
   exampleSentenceSpanish String?
-  studySetId           String
-  studySet             StudySet @relation(fields: [studySetId], references: [id], onDelete: Cascade)
+  studySetId            String
+  studySet              StudySet            @relation(fields: [studySetId], references: [id], onDelete: Cascade)
+  userProgress          UserWordProgress[]
 
   @@unique([studySetId, id])
   @@index([studySetId])

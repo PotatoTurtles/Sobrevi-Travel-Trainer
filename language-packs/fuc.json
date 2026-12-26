@@ -1,0 +1,519 @@
+{
+  "code": "fuc",
+  "name": "Pulaar",
+  "sourceLanguage": "en",
+  "slug": "travel-fuc",
+  "title": "Pulaar for travel",
+  "status": "unverified",
+  "description": "100 useful words and phrases for getting around. Draft Senegal River Valley Pulaar. Native review is needed, especially financial terminology and noun classes. Vegetarian is expressed as “I do not eat meat.”",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Njaafodaa"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "A jaaraama"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "No ngoolu daa?"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Yaltirɗe"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Suudu ndeeɗirde"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Go'o"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Ɗiɗi"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Tati"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Eey"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "Alaa"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Yaafo"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Achanam hakke"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Ñalleen e jamm"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Jam waali?"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Jam ñalli?"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Jam hiiri?"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Ballal!"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Hoto woni?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Ko honɗun?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Hono nde?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Dum no foti jarata?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "Ɗoo"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "Ton"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Ndee"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Ndee ɗen"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Miin"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Aan"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Eemen"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Ndiiyam"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Ñaamdu"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Téere ñaamdu"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Faktir"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Restoraan"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Otel"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Suudu"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Caabi"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Reserwaasiyoŋ"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Taaksi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bis"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Teren"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Gaar"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Aaropoor"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tiket"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Laawol"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Karti"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Nano bang-ge"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Nano ñaamo"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Ko yeesu"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Ɓadii"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "No woddi?"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Udditii"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "Udduɗi"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Hannde"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Janngo"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Jooni"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Caggal"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Mi yiɗi"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Mi sokli"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Mi jogii"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Mi alaa"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Mi faami"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Mi faamaami"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Mi haalata"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Mi haalataa"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Mi ɗaɓɓi"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Mi yahata e"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Mi waawi"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Mi waawaa"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Mi anndi"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Mi anndaa"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Ada waawi wallude mi, njaafodaa?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Ada faama Engale?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Mi majjii"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Mi sellaani"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Doktoor"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Farmaasi"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "Poliis"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Haal toɓɓere"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Kaalis"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Kartal baŋkewal pawingal e ñamaande"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Kaalisi"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Coɗi"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Seerii"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Seɗi"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Go'o kadi"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Ina yoni"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Kacitaari"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Bottaari"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Hiraande"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Caayi"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Kossam"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Mburu"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Gerto"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Gertogal"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Liingu"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Mi ñaamataa teew"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Wuli"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Buubi"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "No weli!"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Ndiyam, njaafodaa"
+    }
+  ],
+  "sources": [
+    "https://jangawolof.org/pulaar/",
+    "https://www.pulaar.fr/dictionnaire/?lettre=k",
+    "https://www.livelingua.com/peace-corps/Pulaar-General/peace-corps-pulaar-manuel-2015.pdf",
+    "https://fsi-language-courses-media.nyc3.cdn.digitaloceanspaces.com/languages-peacecorps/Pulaar-Mauritania/MR_Pulaar_Language_Lessons.pdf",
+    "https://www.au-senegal.com/IMG/pdf/lexique-pulaar-francais.pdf",
+    "https://fr.scribd.com/document/1050518624/Lexique-Pulaar-Alassane-Ba"
+  ]
+}

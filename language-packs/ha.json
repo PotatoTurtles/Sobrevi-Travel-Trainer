@@ -1,0 +1,512 @@
+{
+  "code": "ha",
+  "name": "Hausa",
+  "sourceLanguage": "en",
+  "slug": "travel-ha",
+  "title": "Hausa for travel",
+  "description": "100 useful words and phrases for getting around.",
+  "items": [
+    {
+      "id": 1,
+      "english": "Please",
+      "translation": "Don Allah"
+    },
+    {
+      "id": 2,
+      "english": "Thank you",
+      "translation": "Na gode"
+    },
+    {
+      "id": 3,
+      "english": "Hello",
+      "translation": "Sannu"
+    },
+    {
+      "id": 4,
+      "english": "Exit",
+      "translation": "Mafita"
+    },
+    {
+      "id": 5,
+      "english": "Bathroom",
+      "translation": "Banɗaki"
+    },
+    {
+      "id": 6,
+      "english": "One",
+      "translation": "Ɗaya"
+    },
+    {
+      "id": 7,
+      "english": "Two",
+      "translation": "Biyu"
+    },
+    {
+      "id": 8,
+      "english": "Three",
+      "translation": "Uku"
+    },
+    {
+      "id": 9,
+      "english": "Yes",
+      "translation": "Eh"
+    },
+    {
+      "id": 10,
+      "english": "No",
+      "translation": "A'a"
+    },
+    {
+      "id": 11,
+      "english": "Excuse me",
+      "translation": "Yi haƙuri"
+    },
+    {
+      "id": 12,
+      "english": "Sorry",
+      "translation": "Ina ba da haƙuri"
+    },
+    {
+      "id": 13,
+      "english": "Goodbye",
+      "translation": "Sai an jima"
+    },
+    {
+      "id": 14,
+      "english": "Good morning",
+      "translation": "Ina kwana?"
+    },
+    {
+      "id": 15,
+      "english": "Good afternoon",
+      "translation": "Ina wuni?"
+    },
+    {
+      "id": 16,
+      "english": "Good evening",
+      "translation": "Ina yini?"
+    },
+    {
+      "id": 17,
+      "english": "Help",
+      "translation": "Taimako"
+    },
+    {
+      "id": 18,
+      "english": "Where?",
+      "translation": "Ina?"
+    },
+    {
+      "id": 19,
+      "english": "What?",
+      "translation": "Me?"
+    },
+    {
+      "id": 20,
+      "english": "When?",
+      "translation": "Yaushe?"
+    },
+    {
+      "id": 21,
+      "english": "How much?",
+      "translation": "Nawa?"
+    },
+    {
+      "id": 22,
+      "english": "Here",
+      "translation": "A nan"
+    },
+    {
+      "id": 23,
+      "english": "There",
+      "translation": "A can"
+    },
+    {
+      "id": 24,
+      "english": "This",
+      "translation": "Wannan"
+    },
+    {
+      "id": 25,
+      "english": "That",
+      "translation": "Wancan"
+    },
+    {
+      "id": 26,
+      "english": "I",
+      "translation": "Ni"
+    },
+    {
+      "id": 27,
+      "english": "You",
+      "translation": "Kai / ke"
+    },
+    {
+      "id": 28,
+      "english": "We",
+      "translation": "Mu"
+    },
+    {
+      "id": 29,
+      "english": "Water",
+      "translation": "Ruwa"
+    },
+    {
+      "id": 30,
+      "english": "Food",
+      "translation": "Abinci"
+    },
+    {
+      "id": 31,
+      "english": "Menu",
+      "translation": "Jerin abinci"
+    },
+    {
+      "id": 32,
+      "english": "Bill",
+      "translation": "Lissafin kuɗi"
+    },
+    {
+      "id": 33,
+      "english": "Restaurant",
+      "translation": "Gidan abinci"
+    },
+    {
+      "id": 34,
+      "english": "Hotel",
+      "translation": "Otel"
+    },
+    {
+      "id": 35,
+      "english": "Room",
+      "translation": "Ɗaki"
+    },
+    {
+      "id": 36,
+      "english": "Key",
+      "translation": "Mabuɗi"
+    },
+    {
+      "id": 37,
+      "english": "Reservation",
+      "translation": "Rajista"
+    },
+    {
+      "id": 38,
+      "english": "Taxi",
+      "translation": "Tasi"
+    },
+    {
+      "id": 39,
+      "english": "Bus",
+      "translation": "Bas"
+    },
+    {
+      "id": 40,
+      "english": "Train",
+      "translation": "Jirgin ƙasa"
+    },
+    {
+      "id": 41,
+      "english": "Station",
+      "translation": "Tasha"
+    },
+    {
+      "id": 42,
+      "english": "Airport",
+      "translation": "Filin jirgin sama"
+    },
+    {
+      "id": 43,
+      "english": "Ticket",
+      "translation": "Tikitin tafiya"
+    },
+    {
+      "id": 44,
+      "english": "Street",
+      "translation": "Titi"
+    },
+    {
+      "id": 45,
+      "english": "Map",
+      "translation": "Taswira"
+    },
+    {
+      "id": 46,
+      "english": "Left",
+      "translation": "Hagu"
+    },
+    {
+      "id": 47,
+      "english": "Right",
+      "translation": "Dama"
+    },
+    {
+      "id": 48,
+      "english": "Straight ahead",
+      "translation": "Miƙe gaba"
+    },
+    {
+      "id": 49,
+      "english": "Near",
+      "translation": "Kusa"
+    },
+    {
+      "id": 50,
+      "english": "Far",
+      "translation": "Nesa"
+    },
+    {
+      "id": 51,
+      "english": "Open",
+      "translation": "Buɗe"
+    },
+    {
+      "id": 52,
+      "english": "Closed",
+      "translation": "A rufe"
+    },
+    {
+      "id": 53,
+      "english": "Today",
+      "translation": "Yau"
+    },
+    {
+      "id": 54,
+      "english": "Tomorrow",
+      "translation": "Gobe"
+    },
+    {
+      "id": 55,
+      "english": "Now",
+      "translation": "Yanzu"
+    },
+    {
+      "id": 56,
+      "english": "Later",
+      "translation": "Daga baya"
+    },
+    {
+      "id": 57,
+      "english": "I want",
+      "translation": "Ina so"
+    },
+    {
+      "id": 58,
+      "english": "I need",
+      "translation": "Ina buƙata"
+    },
+    {
+      "id": 59,
+      "english": "I have",
+      "translation": "Ina da"
+    },
+    {
+      "id": 60,
+      "english": "I don’t have",
+      "translation": "Ba ni da"
+    },
+    {
+      "id": 61,
+      "english": "I understand",
+      "translation": "Na fahimta"
+    },
+    {
+      "id": 62,
+      "english": "I don’t understand",
+      "translation": "Ban fahimta ba"
+    },
+    {
+      "id": 63,
+      "english": "I speak",
+      "translation": "Ina magana"
+    },
+    {
+      "id": 64,
+      "english": "I don’t speak",
+      "translation": "Ba na magana"
+    },
+    {
+      "id": 65,
+      "english": "I’m looking for",
+      "translation": "Ina neman"
+    },
+    {
+      "id": 66,
+      "english": "I’m going to",
+      "translation": "Ina zuwa"
+    },
+    {
+      "id": 67,
+      "english": "I can",
+      "translation": "Zan iya"
+    },
+    {
+      "id": 68,
+      "english": "I can’t",
+      "translation": "Ba zan iya ba"
+    },
+    {
+      "id": 69,
+      "english": "I know",
+      "translation": "Na sani"
+    },
+    {
+      "id": 70,
+      "english": "I don’t know",
+      "translation": "Ban sani ba"
+    },
+    {
+      "id": 71,
+      "english": "Can you help me?",
+      "translation": "Za ka iya taimaka mini?"
+    },
+    {
+      "id": 72,
+      "english": "Do you speak English?",
+      "translation": "Kana magana da Turanci?"
+    },
+    {
+      "id": 73,
+      "english": "I’m lost",
+      "translation": "Na ɓace"
+    },
+    {
+      "id": 74,
+      "english": "I’m sick",
+      "translation": "Ba ni da lafiya"
+    },
+    {
+      "id": 75,
+      "english": "Doctor",
+      "translation": "Likita"
+    },
+    {
+      "id": 76,
+      "english": "Pharmacy",
+      "translation": "Shagon magani"
+    },
+    {
+      "id": 77,
+      "english": "Police",
+      "translation": "'Yan sanda"
+    },
+    {
+      "id": 78,
+      "english": "Emergency",
+      "translation": "Gaggawa"
+    },
+    {
+      "id": 79,
+      "english": "Money",
+      "translation": "Kuɗi"
+    },
+    {
+      "id": 80,
+      "english": "Credit card",
+      "translation": "Katin bashi"
+    },
+    {
+      "id": 81,
+      "english": "Cash",
+      "translation": "Kuɗin hannu"
+    },
+    {
+      "id": 82,
+      "english": "Price",
+      "translation": "Farashi"
+    },
+    {
+      "id": 83,
+      "english": "Cheap",
+      "translation": "Arha"
+    },
+    {
+      "id": 84,
+      "english": "Expensive",
+      "translation": "Tsada"
+    },
+    {
+      "id": 85,
+      "english": "One more",
+      "translation": "Ɗaya kuma"
+    },
+    {
+      "id": 86,
+      "english": "Enough",
+      "translation": "Ya isa"
+    },
+    {
+      "id": 87,
+      "english": "Breakfast",
+      "translation": "Karin kumallo"
+    },
+    {
+      "id": 88,
+      "english": "Lunch",
+      "translation": "Abincin rana"
+    },
+    {
+      "id": 89,
+      "english": "Dinner",
+      "translation": "Abincin dare"
+    },
+    {
+      "id": 90,
+      "english": "Coffee",
+      "translation": "Kofi"
+    },
+    {
+      "id": 91,
+      "english": "Tea",
+      "translation": "Shayi"
+    },
+    {
+      "id": 92,
+      "english": "Milk",
+      "translation": "Madara"
+    },
+    {
+      "id": 93,
+      "english": "Bread",
+      "translation": "Gurasa"
+    },
+    {
+      "id": 94,
+      "english": "Chicken",
+      "translation": "Kaza"
+    },
+    {
+      "id": 95,
+      "english": "Fish",
+      "translation": "Kifi"
+    },
+    {
+      "id": 96,
+      "english": "Vegetarian",
+      "translation": "Mai cin kayan lambu"
+    },
+    {
+      "id": 97,
+      "english": "Hot",
+      "translation": "Mai zafi"
+    },
+    {
+      "id": 98,
+      "english": "Cold",
+      "translation": "Mai sanyi"
+    },
+    {
+      "id": 99,
+      "english": "Delicious",
+      "translation": "Mai daɗi"
+    },
+    {
+      "id": 100,
+      "english": "Water, please",
+      "translation": "Ruwa, don Allah"
+    }
+  ],
+  "status": "unverified",
+  "translationNote": "Draft translations; native-speaker review recommended before travel use."
+}
