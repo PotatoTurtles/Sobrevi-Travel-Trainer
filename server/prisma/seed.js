@@ -54,16 +54,6 @@ try {
     if (changed.length) await prisma.$transaction(changed.map(({ id, english, targetText }) => prisma.studyItem.update({ where: { id }, data: { english, targetText } })));
   }
 
-  const spanishPack = packs.find((pack) => pack.code === 'es');
-  const spanishSet = await prisma.studySet.findUniqueOrThrow({ where: { slug: spanishPack.slug }, select: { id: true } });
-  const users = await prisma.user.findMany({ select: { id: true } });
-  if (users.length) {
-    await prisma.userStudySet.createMany({
-      data: users.map(({ id: userId }) => ({ userId, studySetId: spanishSet.id })),
-      skipDuplicates: true,
-    });
-    await prisma.user.updateMany({ where: { lastStudySetSlug: null }, data: { lastStudySetSlug: spanishPack.slug } });
-  }
   console.log(`Seeded ${readyPacks.map((pack) => `${pack.items.length} ${pack.name}`).join(', ')} words.`);
 } finally {
   await prisma.$disconnect();

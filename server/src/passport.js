@@ -2,9 +2,7 @@ import bcrypt from 'bcryptjs';
 import { Strategy as LocalStrategy } from 'passport-local';
 import { Strategy as JwtStrategy, ExtractJwt } from 'passport-jwt';
 
-export const SESSION_COOKIE = 'sobrevi_session';
-
-export function configurePassport(passport, prisma) {
+export function configurePassport(passport, prisma, { jwtSecret, sessionCookie }) {
   passport.use('local', new LocalStrategy({ usernameField: 'email', passwordField: 'password' }, async (email, password, done) => {
     try {
       const user = await prisma.user.findUnique({ where: { email: email.trim().toLowerCase() } });
@@ -16,8 +14,9 @@ export function configurePassport(passport, prisma) {
   }));
 
   passport.use('jwt', new JwtStrategy({
-    jwtFromRequest: ExtractJwt.fromExtractors([(req) => req?.cookies?.[SESSION_COOKIE] || null]),
-    secretOrKey: process.env.JWT_SECRET,
+    jwtFromRequest: ExtractJwt.fromExtractors([(req) => req?.cookies?.[sessionCookie] || null]),
+    secretOrKey: jwtSecret,
+    algorithms: ['HS256'],
   }, async (payload, done) => {
     try {
       const user = await prisma.user.findUnique({ where: { id: payload.sub } });

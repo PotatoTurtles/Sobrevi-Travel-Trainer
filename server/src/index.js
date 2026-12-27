@@ -1,38 +1,61 @@
+import { createAI } from './ai.js';
 import { saveStudyProgress } from './xp.js';
+import { serveFrontend } from './frontend.js';
 import 'dotenv/config';
 import bcrypt from 'bcryptjs';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
+import { rateLimit } from 'express-rate-limit';
 import jwt from 'jsonwebtoken';
 import passport from 'passport';
 import { PrismaClient } from '@prisma/client';
-import { configurePassport, safeUser, SESSION_COOKIE } from './passport.js';
+import { configurePassport, safeUser } from './passport.js';
+import { readConfig } from './config.js';
 
-if (!process.env.JWT_SECRET) throw new Error('JWT_SECRET must be set in server/.env');
-
+const { production, port, webOrigin, jwtSecret } = readConfig();
+const sessionCookie = production ? '__Host-sobrevi_session' : 'sobrevi_session';
 const app = express();
 const prisma = new PrismaClient();
-const port = Number(process.env.PORT || 3001);
-const webOrigin = process.env.WEB_ORIGIN || 'http://localhost:5173';
 
-app.use(cors({ origin: webOrigin, credentials: true }));
+app.disable('x-powered-by');
+if (production && process.env.RAILWAY_ENVIRONMENT_ID) app.set('trust proxy', 1);
+if (webOrigin) app.use(cors({ origin: webOrigin, credentials: true }));
+app.use('/api', (req, res, next) => {
+  res.set('Cache-Control', 'no-store');
+  const origin = req.get('origin');
+  // CORS alone doesn't prevent cross-origin forms from changing session state.
+  if (production && !['GET', 'HEAD', 'OPTIONS'].includes(req.method) && origin &&
+      origin !== webOrigin && origin !== `https://${req.get('host')}`) {
+    return res.status(403).json({ error: 'Request origin is not allowed.' });
+  }
+  next();
+});
+if (production) {
+  app.use(['/api/auth/login', '/api/auth/register'], rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 30,
+    standardHeaders: 'draft-7',
+    legacyHeaders: false,
+    message: { error: 'Too many attempts. Please try again in 15 minutes.' },
+  }));
+}
 app.use(express.json({ limit: '20kb' }));
 app.use(cookieParser());
-configurePassport(passport, prisma);
+configurePassport(passport, prisma, { jwtSecret, sessionCookie });
 app.use(passport.initialize());
 
 const requireAuth = passport.authenticate('jwt', { session: false });
 const cookieOptions = () => ({
   httpOnly: true,
-  secure: process.env.NODE_ENV === 'production',
+  secure: production,
   sameSite: 'lax',
   path: '/',
 });
 
 function issueToken(res, user) {
-  const token = jwt.sign({ sub: user.id, authVersion: user.authVersion }, process.env.JWT_SECRET, { expiresIn: '7d' });
-  res.cookie(SESSION_COOKIE, token, { ...cookieOptions(), maxAge: 7 * 24 * 60 * 60 * 1000 });
+  const token = jwt.sign({ sub: user.id, authVersion: user.authVersion }, jwtSecret, { algorithm: 'HS256', expiresIn: '7d' });
+  res.cookie(sessionCookie, token, { ...cookieOptions(), maxAge: 7 * 24 * 60 * 60 * 1000 });
 }
 
 function scenarioForItem(item) {
@@ -123,7 +146,8 @@ app.post('/api/auth/register', async (req, res, next) => {
     const password = typeof req.body?.password === 'string' ? req.body.password : '';
     const displayName = typeof req.body?.displayName === 'string' ? req.body.displayName.trim() : null;
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ error: 'Enter a valid email address.' });
-    if (password.length < 10 || password.length > 200) return res.status(400).json({ error: 'Password must be at least 10 characters.' });
+    if (password.length < 10) return res.status(400).json({ error: 'Password must be at least 10 characters.' });
+    if (Buffer.byteLength(password, 'utf8') > 72) return res.status(400).json({ error: 'Password exceeds the 72-byte limit. Choose a shorter password.' });
     if (displayName && displayName.length > 60) return res.status(400).json({ error: 'Display name must be 60 characters or fewer.' });
 
     const passwordHash = await bcrypt.hash(password, 12);
@@ -145,6 +169,9 @@ app.post('/api/auth/register', async (req, res, next) => {
 });
 
 app.post('/api/auth/login', (req, res, next) => {
+  if (typeof req.body?.email !== 'string' || typeof req.body?.password !== 'string') {
+    return res.status(400).json({ error: 'Enter an email and password.' });
+  }
   passport.authenticate('local', { session: false }, (error, user, info) => {
     if (error) return next(error);
     if (!user) return res.status(401).json({ error: info?.message || 'Unable to sign in.' });
@@ -156,7 +183,7 @@ app.post('/api/auth/login', (req, res, next) => {
 app.post('/api/auth/logout', requireAuth, async (req, res, next) => {
   try {
     await prisma.user.update({ where: { id: req.user.id }, data: { authVersion: { increment: 1 } } });
-    res.clearCookie(SESSION_COOKIE, cookieOptions());
+    res.clearCookie(sessionCookie, cookieOptions());
     res.status(204).end();
   } catch (error) { next(error); }
 });
@@ -306,7 +333,20 @@ app.put('/api/me/progress/:languageCode/:studyItemId', requireAuth, async (req, 
   } catch (error) { next(error); }
 });
 
-app.post('/api/me/progress/:languageCode/:studyItemId/sentence', requireAuth, async (req, res, next) => {
+const ai = createAI();
+if (production && !ai.enabled) console.warn('AI_PROVIDER is disabled. Level 3 and 4 questions require a provider.');
+const limitGeneration = rateLimit({
+  windowMs: 60_000,
+  limit: 30,
+  keyGenerator: req => req.user.id,
+  standardHeaders: 'draft-7',
+  legacyHeaders: false,
+  message: { error: 'Too many questions. Please wait one minute.' },
+  skip: () => !production,
+});
+
+app.post('/api/me/progress/:languageCode/:studyItemId/sentence', requireAuth, limitGeneration, async (req, res) => {
+  if (!ai.enabled) return res.status(503).json({ error: 'AI practice is disabled.' });
   try {
     const languageCode = req.params.languageCode.toLowerCase();
     const studyItemId = Number(req.params.studyItemId);
@@ -329,35 +369,18 @@ app.post('/api/me/progress/:languageCode/:studyItemId/sentence', requireAuth, as
       `Target phrase: ${item.targetText}`,
       `Meaning: ${item.english}`,
     ].join('\n');
-    const baseUrl = (process.env.OLLAMA_BASE_URL || 'http://localhost:11434').replace(/\/$/, '');
-    const response = await fetch(`${baseUrl}/api/generate`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: process.env.OLLAMA_MODEL || 'qwen3:1.7b',
-        prompt,
-        stream: false,
-        think: false,
-        keep_alive: '30m',
-        options: { temperature: 0.35, num_predict: 40, num_ctx: 512 },
-      }),
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!response.ok) {
-      console.error(`Ollama returned HTTP ${response.status} for a level-three sentence request.`);
-      return res.status(502).json({ error: 'The local model could not create a sentence. Try again.' });
-    }
-    const result = await response.json();
-    const sentence = typeof result.response === 'string' ? result.response.trim().replace(/^["“]|["”]$/g, '') : '';
-    if (!sentence || sentence.length > 280) return res.status(502).json({ error: 'The local model returned an unusable sentence. Try again.' });
+    const text = await ai.generate(prompt, { temperature: 0.35, timeout: 30000 });
+    const sentence = text.replace(/^["“]|["”]$/g, '');
+    if (!sentence || sentence.length > 280) return res.status(502).json({ error: 'The AI provider returned an unusable sentence. Try again.' });
     res.json({ sentence });
   } catch (error) {
-    console.error('Local sentence generation failed:', error.message);
-    res.status(502).json({ error: 'The local model could not create a sentence. Try again.' });
+    console.error('Sentence generation failed:', error.message);
+    res.status(502).json({ error: 'The AI provider could not create a sentence. Try again.' });
   }
 });
 
-app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async (req, res, next) => {
+app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, limitGeneration, async (req, res) => {
+  if (!ai.enabled) return res.status(503).json({ error: 'AI practice is disabled.' });
   try {
     const languageCode = req.params.languageCode.toLowerCase();
     const studyItemId = Number(req.params.studyItemId);
@@ -373,8 +396,7 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
     const scenario = scenarioForItem(item);
     const phraseVariants = item.targetText.split('/').map((phrase) => phrase.trim()).filter(Boolean);
     const targetPhrase = phraseVariants[Math.floor(Math.random() * phraseVariants.length)] || item.targetText;
-    const baseUrl = (process.env.OLLAMA_BASE_URL || 'http://localhost:11434').replace(/\/$/, '');
-    const model = process.env.OLLAMA_MODEL || 'qwen3:1.7b';
+
     const sentencePrompt = [
       `Immediately write ONE natural, simple travel sentence entirely in standard ${language.name}, using its usual writing system. Keep it under 10 words.`,
       'Do not reason, explain, translate, or add alternatives. Give the first valid sentence now.',
@@ -388,20 +410,13 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
       `Target phrase: ${targetPhrase}`,
       `Meaning of the phrase: ${item.english}`,
     ].join('\n');
-    const sentenceResponse = await fetch(`${baseUrl}/api/generate`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model, prompt: sentencePrompt, stream: false, think: false, keep_alive: '30m', options: { temperature: 0.2, num_predict: 40, num_ctx: 512 } }),
-      signal: AbortSignal.timeout(25000),
-    });
-    if (!sentenceResponse.ok) return res.status(502).json({ error: 'The local model could not create a sentence. Try again.' });
-    const sentenceResult = await sentenceResponse.json();
+    const sentenceResult = await ai.generate(sentencePrompt);
     const cleanSentence = (value) => typeof value === 'string' ? value.trim().replace(/^['“"]|['”"]$/g, '') : '';
     const normalizeForMatch = (value) => value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[¿?¡!.,;:]/g, '').replace(/\s+/g, ' ').trim();
     const isNaturalTargetSentence = (value) => value && value.length <= 140
       && normalizeForMatch(value).includes(normalizeForMatch(targetPhrase))
       && !/\b(digo|dico|decir|dire|palabra|frase|parola|mot|say|word|phrase)\b/i.test(value.replace(/[«»“”]/g, ''));
-    let sentence = cleanSentence(sentenceResult.response);
+    let sentence = cleanSentence(sentenceResult);
     if (!isNaturalTargetSentence(sentence)) {
       const repairPrompt = [
         'Rewrite this immediately as one natural, simple sentence entirely in standard ' + language.name + ' under 10 words, using its usual writing system.',
@@ -413,19 +428,12 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
         'Return only the corrected sentence.',
       ].join('\n');
       try {
-        const repairedResponse = await fetch(baseUrl + '/api/generate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ model, prompt: repairPrompt, stream: false, think: false, keep_alive: '30m', options: { temperature: 0.1, num_predict: 40, num_ctx: 512 } }),
-          signal: AbortSignal.timeout(15000),
-        });
-        const repaired = repairedResponse.ok ? await repairedResponse.json() : null;
-        const repairedSentence = cleanSentence(repaired?.response);
+        const repairedSentence = cleanSentence(await ai.generate(repairPrompt, { temperature: 0.1, timeout: 15000 }));
         if (isNaturalTargetSentence(repairedSentence)) sentence = repairedSentence;
       } catch { /* Report a retry if the model cannot make a natural sentence. */ }
     }
     if (!isNaturalTargetSentence(sentence)) {
-      return res.status(502).json({ error: 'The local model did not make a natural sentence. Try again.' });
+      return res.status(502).json({ error: 'The AI provider did not make a natural sentence. Try again.' });
     }
 
     const gistPrompt = [
@@ -439,22 +447,12 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
       `Picture context (supporting clue only): ${scenario.promptContext}`,
       `Sentence to understand (${language.name}): ${sentence}`,
     ].join('\n');
-    const gistResponse = await fetch(`${baseUrl}/api/generate`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model, prompt: gistPrompt, format: 'json', stream: false, think: false, keep_alive: '30m', options: { temperature: 0.2, num_predict: 100, num_ctx: 512 } }),
-      signal: AbortSignal.timeout(20000),
-    });
-    let result = null;
-    if (gistResponse.ok) {
-      const generated = await gistResponse.json();
-      try { result = JSON.parse(generated.response || ''); } catch { result = null; }
-    }
+    const result = await ai.generate(gistPrompt, { json: true, tokens: 100, timeout: 20000 });
     const sentenceMeaning = typeof result?.sentenceMeaning === 'string' ? result.sentenceMeaning.trim() : '';
     const correctGist = typeof result?.correctGist === 'string' ? result.correctGist.trim() : '';
     let gists = [correctGist, ...(Array.isArray(result?.wrongGists) ? result.wrongGists.map((gist) => typeof gist === 'string' ? gist.trim() : '') : [])];
     let correctIndex = 0;
-    if (!sentenceMeaning || sentenceMeaning.length > 180) return res.status(502).json({ error: 'The local model could not interpret the sentence. Try again.' });
+    if (!sentenceMeaning || sentenceMeaning.length > 180) return res.status(502).json({ error: 'The AI provider could not interpret the sentence. Try again.' });
     if (gists.length !== 4 || gists.some((gist) => !gist || gist.length > 90)) {
       gists = [sentenceMeaning, ...fallbackGists(scenario.id).slice(1)];
     }
@@ -468,22 +466,9 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
         `Choices: ${JSON.stringify(gists)}`,
       ].join('\n');
       try {
-        const correctionResponse = await fetch(`${baseUrl}/api/generate`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            model: process.env.OLLAMA_MODEL || 'qwen3:1.7b',
-            prompt: englishOnlyPrompt,
-            format: 'json',
-            stream: false,
-            think: false,
-            keep_alive: '30m',
-            options: { temperature: 0.1, num_predict: 65, num_ctx: 512 },
-          }),
-          signal: AbortSignal.timeout(15000),
+        const { gists: correctedGists } = await ai.generate(englishOnlyPrompt, {
+          json: true, temperature: 0.1, tokens: 65, timeout: 15000,
         });
-        const corrected = correctionResponse.ok ? await correctionResponse.json() : null;
-        const correctedGists = corrected ? JSON.parse(corrected.response || '').gists : null;
         if (Array.isArray(correctedGists) && correctedGists.length === 4 && correctedGists.every((gist) => typeof gist === 'string' && gist.trim() && gist.length <= 90) && !containsTargetLanguageMarkers(correctedGists, languageCode) && !gistChoicesAreTooSimilar(correctedGists)) {
           gists = correctedGists.map((gist) => gist.trim());
         } else {
@@ -505,7 +490,7 @@ app.post('/api/me/progress/:languageCode/:studyItemId/gist', requireAuth, async 
     });
   } catch (error) {
     console.error('Level-four gist generation failed:', error.message);
-    res.status(502).json({ error: 'The local model could not create this image question. Try again.' });
+    res.status(502).json({ error: 'The AI provider could not create this image question. Try again.' });
   }
 });
 
@@ -530,12 +515,16 @@ app.get('/api/study-sets/:slug/items', async (req, res, next) => {
   } catch (error) { next(error); }
 });
 
+if (production) serveFrontend(app);
+
 app.use((error, _req, res, _next) => {
-  console.error(error);
+  if (error.type === 'entity.parse.failed') return res.status(400).json({ error: 'Invalid JSON.' });
+  if (error.type === 'entity.too.large') return res.status(413).json({ error: 'Request too large.' });
+  console.error('Request failed', error.name, error.code);
   res.status(500).json({ error: 'Something went wrong.' });
 });
 
-const server = app.listen(port, () => console.log(`API listening on http://localhost:${port}`));
+const server = app.listen(port, '0.0.0.0', () => console.log(`Sobrevi listening on port ${port}`));
 const close = async () => { server.close(); await prisma.$disconnect(); };
 process.on('SIGINT', close);
 process.on('SIGTERM', close);

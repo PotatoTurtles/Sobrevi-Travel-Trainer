@@ -1,5 +1,7 @@
 # Sobrevi-Travel-Trainer
 
+See [DEPLOYMENT.md](DEPLOYMENT.md) for Railway setup and production AI configuration.
+
 Language learning without learning the language, just enough to travel.
 
 ## Stack
