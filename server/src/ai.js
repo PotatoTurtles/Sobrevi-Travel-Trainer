@@ -26,6 +26,14 @@ export function createAI(env = process.env, send = fetch) {
   }
 
   const hosted = provider === 'openai';
+  const timeoutOverride = env.AI_TIMEOUT_MS === undefined ? undefined : Number(env.AI_TIMEOUT_MS);
+  if (timeoutOverride !== undefined && (!Number.isInteger(timeoutOverride) || timeoutOverride < 1000 || timeoutOverride > 240000)) {
+    throw new Error('AI_TIMEOUT_MS must be between 1000 and 240000.');
+  }
+  const threads = env.OLLAMA_NUM_THREADS === undefined ? undefined : Number(env.OLLAMA_NUM_THREADS);
+  if (threads !== undefined && (!Number.isInteger(threads) || threads < 1 || threads > 128)) {
+    throw new Error('OLLAMA_NUM_THREADS must be between 1 and 128.');
+  }
   const model = hosted ? required(env, 'AI_MODEL') : env.OLLAMA_MODEL?.trim() || 'qwen3:1.7b';
   const url = hosted
     ? endpoint(required(env, 'AI_BASE_URL'), 'AI_BASE_URL', '/chat/completions', true)
@@ -40,13 +48,13 @@ export function createAI(env = process.env, send = fetch) {
       max_tokens: tokens,
       ...(json && { response_format: { type: 'json_object' } }),
     } : {
-      model, prompt, stream: false, think: false, keep_alive: '30m',
-      options: { temperature, num_predict: tokens, num_ctx: 512 },
+      model, prompt, stream: false, think: false,
+      options: { temperature, num_predict: tokens, num_ctx: 512, ...(threads && { num_thread: threads }) },
       ...(json && { format: 'json' }),
     };
     const response = await send(url, {
       method: 'POST', headers, body: JSON.stringify(body),
-      redirect: 'error', signal: AbortSignal.timeout(timeout),
+      redirect: 'error', signal: AbortSignal.timeout(timeoutOverride ?? (hosted ? timeout : Math.max(timeout, 120000))),
     });
     if (!response.ok) throw new Error(`AI provider returned HTTP ${response.status}.`);
     const result = await response.json();

@@ -55,3 +55,21 @@ test('provider failures do not expose response bodies', async () => {
   const invalid = createAI({}, async () => Response.json({ response: 'malformed' }));
   await assert.rejects(invalid.generate('Test', { json: true }), /invalid JSON/);
 });
+
+test('Ollama gets time to warm up and respects server keep-alive', async t => {
+  const deadlines = [];
+  t.mock.method(AbortSignal, 'timeout', ms => { deadlines.push(ms); return new AbortController().signal; });
+  const ai = createAI({ OLLAMA_NUM_THREADS: '2' }, async (_url, options) => {
+    const body = JSON.parse(options.body);
+    assert.equal(body.options.num_thread, 2);
+    assert.equal('keep_alive' in body, false);
+    return Response.json({ response: 'Bonjour.' });
+  });
+  await ai.generate('Test', { timeout: 30000 });
+  assert.deepEqual(deadlines, [120000]);
+  const override = createAI({ AI_TIMEOUT_MS: '180000' }, async () => Response.json({ response: 'Bonjour.' }));
+  await override.generate('Test');
+  assert.equal(deadlines.at(-1), 180000);
+  assert.throws(() => createAI({ OLLAMA_NUM_THREADS: '0' }), /OLLAMA_NUM_THREADS/);
+  assert.throws(() => createAI({ AI_TIMEOUT_MS: 'bad' }), /AI_TIMEOUT_MS/);
+});
